@@ -1,0 +1,27 @@
+.header{
+    max-width: 1620px;
+    width: 100%;
+    border: 1px solid red;
+    display: flex;
+    justify-content: center;
+    &__box{
+        max-width: 1480px;
+        width: 100%;
+        border: 1px solid green;
+        display: flex;
+        justify-content: center;
+        background-color: #0A3E3F;
+    }&__nav{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }&__logo{
+        display: flex;
+        
+    }&__about{
+        display: flex;
+        gap: 25px;
+        justify-content: center;
+        
+    }
+}
